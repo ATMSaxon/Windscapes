@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+pyarrow
+h5py
+torch>=2.1
+duckdb
+shapely>=2.0
+pyproj
+rasterio
+huggingface_hub
