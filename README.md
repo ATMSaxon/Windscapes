@@ -6,7 +6,7 @@
 
 Shixiong Zhou · Yuxuan Yang · Huanxia Wei · Yue Cao · Haomin Wen\* · Yuxuan Liang\*
 
-[![Project Page](https://img.shields.io/badge/Project%20Page-atczhou.ac%2FWindscapes-1d4e89?style=flat-square)](https://atczhou.ac/Windscapes/)
+[![Project Page](https://img.shields.io/badge/Project%20Page-GitHub%20Pages-1d4e89?style=flat-square)](https://shixiong-zhou.github.io/Windscapes/)
 [![Dataset](https://img.shields.io/badge/Dataset-ModelScope-1d4e89?style=flat-square)](https://www.modelscope.cn/datasets/ZXX0926/Windscapes)
 [![Code License](https://img.shields.io/badge/Code-MIT-4b5563?style=flat-square)](LICENSE)
 [![Data License](https://img.shields.io/badge/Data-CC%20BY--NC%204.0-4b5563?style=flat-square)](https://creativecommons.org/licenses/by-nc/4.0/)
